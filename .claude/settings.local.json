@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm -v)",
+      "PowerShell(node -v)",
+      "PowerShell(npm -v)",
+      "Read(//c/Users/DMATE/.claude//**)",
+      "Read(//c/Users/DMATE/.claude/**)",
+      "PowerShell(claude --help 2>&1)",
+      "WebFetch(domain:github.com)",
+      "PowerShell(winget --version)",
+      "PowerShell(winget install OpenJS.NodeJS.LTS --scope user --accept-source-agreements --accept-package-agreements --silent)",
+      "PowerShell($nodePath = \"C:\\\\Users\\\\DMATE\\\\AppData\\\\Local\\\\Microsoft\\\\WinGet\\\\Packages\\\\OpenJS.NodeJS.LTS_Microsoft.Winget.Source_8wekyb3d8bbwe\\\\node-v24.15.0-win-x64\"; $env:PATH = \"$nodePath;$env:PATH\"; node -v; npm -v)",
+      "PowerShell($nodePath = \"C:\\\\Users\\\\DMATE\\\\AppData\\\\Local\\\\Microsoft\\\\WinGet\\\\Packages\\\\OpenJS.NodeJS.LTS_Microsoft.Winget.Source_8wekyb3d8bbwe\\\\node-v24.15.0-win-x64\"; & \"$nodePath\\\\npm.cmd\" -v)",
+      "PowerShell($nodePath = \"C:\\\\Users\\\\DMATE\\\\AppData\\\\Local\\\\Microsoft\\\\WinGet\\\\Packages\\\\OpenJS.NodeJS.LTS_Microsoft.Winget.Source_8wekyb3d8bbwe\\\\node-v24.15.0-win-x64\"; & \"$nodePath\\\\npm.cmd\" i -g oh-my-claude-sisyphus@latest)",
+      "PowerShell($nodePath = \"C:\\\\Users\\\\DMATE\\\\AppData\\\\Local\\\\Microsoft\\\\WinGet\\\\Packages\\\\OpenJS.NodeJS.LTS_Microsoft.Winget.Source_8wekyb3d8bbwe\\\\node-v24.15.0-win-x64\"; $npmGlobalDir = \"$env:APPDATA\\\\npm\"; $env:PATH = \"$nodePath;$npmGlobalDir;$env:PATH\"; & \"$nodePath\\\\npm.cmd\" i -g oh-my-claude-sisyphus@latest 2>&1 | Select-Object -Last 40)",
+      "PowerShell($nodePath = \"C:\\\\Users\\\\DMATE\\\\AppData\\\\Local\\\\Microsoft\\\\WinGet\\\\Packages\\\\OpenJS.NodeJS.LTS_Microsoft.Winget.Source_8wekyb3d8bbwe\\\\node-v24.15.0-win-x64\"; $npmGlobalDir = \"$env:APPDATA\\\\npm\"; $env:PATH = \"$nodePath;$npmGlobalDir;$env:PATH\"; & \"$npmGlobalDir\\\\omc.cmd\" install --help 2>&1 | Select-Object -First 30)",
+      "PowerShell($nodePath = \"C:\\\\Users\\\\DMATE\\\\AppData\\\\Local\\\\Microsoft\\\\WinGet\\\\Packages\\\\OpenJS.NodeJS.LTS_Microsoft.Winget.Source_8wekyb3d8bbwe\\\\node-v24.15.0-win-x64\"; $npmGlobalDir = \"$env:APPDATA\\\\npm\"; $env:PATH = \"$nodePath;$npmGlobalDir;$env:PATH\"; & \"$npmGlobalDir\\\\omc.cmd\" install --skip-claude-check)",
+      "PowerShell($nodePath = \"C:\\\\Users\\\\DMATE\\\\AppData\\\\Local\\\\Microsoft\\\\WinGet\\\\Packages\\\\OpenJS.NodeJS.LTS_Microsoft.Winget.Source_8wekyb3d8bbwe\\\\node-v24.15.0-win-x64\"; $npmGlobalDir = \"$env:APPDATA\\\\npm\"; $env:PATH = \"$nodePath;$npmGlobalDir;$env:PATH\"; & \"$npmGlobalDir\\\\omc.cmd\" install --force --skip-claude-check 2>&1 | Select-String -Pattern \"hook|statusLine|settings\" | Select-Object -First 20)",
+      "Bash(node -v)",
+      "Bash(npm install *)",
+      "Bash(npx vitest *)",
+      "Bash(awk '-F[:,]' ' *)",
+      "Bash(awk ' *)",
+      "Bash(node scripts/check-ip-safe.mjs)",
+      "Bash(echo \"exit: $?\")",
+      "Bash(node scripts/check-audio-licenses.mjs)",
+      "Bash(node /c/개발/test2/scripts/check-ip-safe.mjs)",
+      "Bash(node /c/개발/test2/scripts/check-audio-licenses.mjs)",
+      "Bash(npx tsc *)",
+      "Bash(npm run *)",
+      "Bash(echo \"exit=$?\")",
+      "Bash(node scripts/check-build-size.mjs)"
+    ]
+  }
+}

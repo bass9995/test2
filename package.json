@@ -1,0 +1,25 @@
+{
+  "name": "korean-honey-cookie-puzzle",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Korean Honey Cookie Puzzle — light-orthodox falling block puzzle game with yakgwa-themed characters",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check:size": "node scripts/check-build-size.mjs",
+    "check:ip": "node scripts/check-ip-safe.mjs",
+    "check:audio": "node scripts/check-audio-licenses.mjs",
+    "check": "npm run test && npm run check:ip && npm run check:audio && npm run build && npm run check:size"
+  },
+  "devDependencies": {
+    "vite": "^5.4.10",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.4",
+    "jsdom": "^25.0.1",
+    "@types/node": "^22.9.0"
+  }
+}
